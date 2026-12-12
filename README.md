@@ -50,6 +50,8 @@ java Main
 ## D. Screenshots
 ![Program output](docs/screenshots/output1.png)
 
+![Compile and run](docs/screenshots/output2.png)
+
 ## E. Reflection
 In this assignment I learned how to design classes in Java, how to hide data with private fields
 and control access with getters and setters, and how to use arrays of objects. I also practiced
