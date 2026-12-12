@@ -1,8 +1,10 @@
+// Represents a course that contains an array of students (composition).
 public class Course {
     private String courseName;
     private String instructor;
     private Student[] students;
 
+    // Creates a course with a fixed number of places for students.
     public Course(String courseName, String instructor, int size) {
         this.courseName = courseName;
         this.instructor = instructor;
@@ -15,6 +17,7 @@ public class Course {
     public String getCourseName() { return courseName; }
     public String getInstructor() { return instructor; }
 
+    // Puts a student into the array at the given index (with validation).
     public void addStudent(Student s, int index) {
         if (s == null) {
             System.out.println("Student is null");
@@ -27,6 +30,7 @@ public class Course {
         students[index] = s;
     }
 
+    // Calculates the average GPA of all enrolled students.
     public double courseAverageGPA() {
         double sum = 0;
         int count = 0;
@@ -42,6 +46,7 @@ public class Course {
         return sum / count;
     }
 
+    // Finds the student with the most credits.
     public Student highestCreditStudent() {
         Student best = null;
         for (int i = 0; i < students.length; i++) {
@@ -53,6 +58,7 @@ public class Course {
         return best;
     }
 
+    // Returns a short summary of the course.
     @Override
     public String toString() {
         int count = 0;
