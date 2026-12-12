@@ -1,5 +1,7 @@
+// Driver program: creates students and a course, then processes the data.
 public class Main {
 
+    // Returns the student with the highest GPA.
     public static Student getTopStudent(Student[] arr) {
         Student top = null;
         for (int i = 0; i < arr.length; i++) {
@@ -10,6 +12,7 @@ public class Main {
         return top;
     }
 
+    // Counts students with GPA >= 3.5.
     public static int countHonors(Student[] arr) {
         int count = 0;
         for (int i = 0; i < arr.length; i++) {
@@ -20,6 +23,7 @@ public class Main {
         return count;
     }
 
+    // Sums credits of all students.
     public static int totalCredits(Student[] arr) {
         int total = 0;
         for (int i = 0; i < arr.length; i++) {
@@ -38,18 +42,21 @@ public class Main {
         students[3] = new Student("Dana Omar", "250004", "Cybersecurity");
         students[4] = new Student("Timur Bek", "250005", "Data Science");
 
+        // Set GPAs
         students[0].updateGPA(3.8);
         students[1].updateGPA(3.4);
         students[2].updateGPA(3.9);
         students[3].updateGPA(3.1);
         students[4].updateGPA(3.6);
 
+        // Add credits
         students[0].addCredits(60);
         students[1].addCredits(45);
         students[2].addCredits(72);
         students[3].addCredits(30);
         students[4].addCredits(54);
 
+        // Invalid data to demonstrate error handling
         students[3].updateGPA(5.0);
         students[2].addCredits(-5);
 
@@ -58,6 +65,7 @@ public class Main {
             System.out.println(students[i]);
         }
 
+        // Create a course and insert students
         Course course = new Course("Object-Oriented Programming", "Dr. Ivanov", 5);
         for (int i = 0; i < students.length; i++) {
             course.addStudent(students[i], i);
