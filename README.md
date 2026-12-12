@@ -53,10 +53,5 @@ java Main
 ![Compile and run](docs/screenshots/output2.png)
 
 ## E. Reflection
-In this assignment I learned how to design classes in Java, how to hide data with private fields
-and control access with getters and setters, and how to use arrays of objects. I also practiced
-working with Git and GitHub: cloning a repository, making commits and pushing changes.
-
-The main challenges were handling invalid input and null values in the array, and setting up the
-tools. Encapsulation makes the code safer, because the state of an object can only be changed
-through methods that check the data. OOP also makes the code easier to read, reuse and maintain.
+In this assignment I learned how to built a project with several classes. I understood how a constructor sets starting values, how a Course can keep an array of Student objects, and why fields should be private: a setter checks the data, so an invalid GPA never gets into the object. It also my first time using Git and Github with commits and a README report.
+The hardest part was setup (Java, Git and Terminal) and small mistakes like naming a file course.java instead of Course.Java. Another challenge was null values in the array, so I added null checks. I think encapsulation and OOP make code safer and easer to read, because every class has its own job and the data is protected.
